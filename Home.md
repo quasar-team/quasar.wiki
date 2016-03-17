@@ -9,7 +9,7 @@ These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C+
 To learn more about Quasar:
 - read the documentation in Documentation/ folder
 - read Quasar papers
-( TODO list)
+-- http://icalepcs.synchrotron.org.au/papers/web3o02.pdf
 -  watch Quasar tutorials:
 
 https://www.youtube.com/watch?v=ie_z1tKSjBo
