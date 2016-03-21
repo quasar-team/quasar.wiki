@@ -6,7 +6,7 @@ Quasar originated as an internal project at CERN, but now is used also by commer
 
 These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C++ UA Toolkit and Open62541 OPC UA Stack. Even though Open62541 still resides in a separate branch, it is fully usable, but misses few features with respect to UA Toolkit backend.
 
-To learn more about Quasar:
+## To learn more about Quasar:
 - read the documentation in Documentation/ folder
 - read Quasar papers
 -- http://icalepcs.synchrotron.org.au/papers/web3o02.pdf
