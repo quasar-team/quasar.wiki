@@ -13,5 +13,7 @@ To learn more about Quasar:
 -  watch Quasar tutorials:
 
 -- channel: https://www.youtube.com/channel/UCQdLb4N-CEWrpYROcC-UF6w
--- part 1: https://www.youtube.com/watch?v=ie_z1tKSjBo
--- part 2: https://www.youtube.com/watch?v=rSQjR-WSqbs
+-- part 1: 
+https://www.youtube.com/watch?v=ie_z1tKSjBo
+-- part 2: 
+https://www.youtube.com/watch?v=rSQjR-WSqbs
