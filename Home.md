@@ -15,9 +15,13 @@ http://icalepcs.synchrotron.org.au/papers/web3o02.pdf
 ### Quasar tutorials:
 
 channel: https://www.youtube.com/channel/UCQdLb4N-CEWrpYROcC-UF6w
+
 part 1 - setting up a simple project, building, running, connecting using OPC-UA client
+
 https://www.youtube.com/watch?v=ie_z1tKSjBo
+
 part 2 - basics of address space modelling and working with design
+
 https://www.youtube.com/watch?v=rSQjR-WSqbs
 
 ### Documentation
