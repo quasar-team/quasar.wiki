@@ -12,4 +12,6 @@ To learn more about Quasar:
 -- http://icalepcs.synchrotron.org.au/papers/web3o02.pdf
 -  watch Quasar tutorials:
 
-https://www.youtube.com/watch?v=ie_z1tKSjBo
+-- channel: https://www.youtube.com/channel/UCQdLb4N-CEWrpYROcC-UF6w
+-- part 1: https://www.youtube.com/watch?v=ie_z1tKSjBo
+-- part 2: https://www.youtube.com/watch?v=rSQjR-WSqbs
