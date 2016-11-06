@@ -10,6 +10,7 @@ These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C+
 
 
 ### Quasar papers
+http://iopscience.iop.org/article/10.1088/1742-6596/664/8/082039/pdf
 http://icalepcs.synchrotron.org.au/papers/web3o02.pdf
 
 ### Quasar tutorials:
