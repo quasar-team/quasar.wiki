@@ -4,7 +4,7 @@ This is Quasar, a fully-fledged solution to develop OPC UA servers.
 
 Quasar originated as an internal project at CERN, but now is used also by commercial companies and for private, open-source projects.
 
-These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C++ UA Toolkit and Open62541 OPC UA Stack. Even though Open62541 still resides in a separate branch, it is fully usable, but misses few features with respect to UA Toolkit backend.
+These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C++ UA Toolkit (which requires a paid license) and Open62541 OPC UA Stack. The latter one has bit less features but still covers a lot and it is very easy to use.
 
 ## To learn more about Quasar
 
