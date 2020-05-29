@@ -4,26 +4,20 @@ This is Quasar, a fully-fledged solution to develop OPC UA servers.
 
 Quasar originated as an internal project at CERN, but now is used also by commercial companies and for private, open-source projects.
 
-These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C++ UA Toolkit (which requires a paid license) and Open62541 OPC UA Stack. The latter one has bit less features but still covers a lot and it is very easy to use.
+These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C++ UA Toolkit (which requires a paid license) and Open62541 OPC UA Stack (free and open-source). The latter one has bit less features but still covers a lot and it is very easy to use.
 
 ## To learn more about Quasar
+
+### Quasar training, to get your from level zero up to quite complex OPC-UA servers and clients:
+
+channel: https://www.youtube.com/channel/UCQdLb4N-CEWrpYROcC-UF6w
+
 
 
 ### Quasar papers
 http://iopscience.iop.org/article/10.1088/1742-6596/664/8/082039/pdf
 http://icalepcs.synchrotron.org.au/papers/web3o02.pdf
 
-### Quasar tutorials:
-
-channel: https://www.youtube.com/channel/UCQdLb4N-CEWrpYROcC-UF6w
-
-part 1 - setting up a simple project, building, running, connecting using OPC-UA client
-
-https://www.youtube.com/watch?v=ie_z1tKSjBo
-
-part 2 - basics of address space modelling and working with design
-
-https://www.youtube.com/watch?v=rSQjR-WSqbs
 
 ### Documentation
 read the documentation in Documentation/ folder
