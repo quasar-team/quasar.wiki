@@ -8,7 +8,9 @@ These days Quasar supports two OPC UA backends ("stacks"): Unified Automation C+
 
 ## To learn more about Quasar
 
-### Quasar training, to get your from level zero up to quite complex OPC-UA servers and clients:
+### Quasar training
+Gets your from level zero up to quite complex OPC-UA servers and clients:
+https://www.youtube.com/watch?v=v212aPmbahM&list=PLz6bxFrT1-KBZxoSxr4ZvlTyxNeYE3L7b
 
 channel: https://www.youtube.com/channel/UCQdLb4N-CEWrpYROcC-UF6w
 
