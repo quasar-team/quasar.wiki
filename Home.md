@@ -27,4 +27,4 @@ http://icalepcs.synchrotron.org.au/papers/web3o02.pdf
 
 
 ### Documentation
-read the documentation in Documentation/ folder
+The project website is [quasar.docs.cern.ch](https://quasar.docs.cern.ch/), where you can obtain more information.
